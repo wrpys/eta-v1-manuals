@@ -43,7 +43,18 @@ python scripts/build.py books/etatrade --edition customers/customer-a   # 客户
 
 发布记录见 `publishing/releases.yaml`，Tag 规则见 `guides/publishing.md`。
 
-依赖：Pandoc 3.x、Python 3 + PyYAML、Microsoft Edge。
+## 飞书双入口
+
+```text
+python scripts/feishu-push.py <章节路径>              # Git → 飞书：新建飞书工作稿
+python scripts/feishu-push.py <章节路径> --update     # Git → 飞书：覆盖已有文档（先 pull！）
+python scripts/feishu-pull.py <章节路径>              # 飞书 → Git：收稿
+python scripts/feishu-pull.py --all                   # 收稿所有已映射章节
+```
+
+映射关系在 `publishing/feishu-map.yaml`。详细操作步骤见 `guides/editing.md`。
+
+依赖：Pandoc 3.x、Python 3 + PyYAML、Microsoft Edge、Node.js + lark-cli（`npm install -g @larksuite/cli`）。
 
 ## 相关项目
 

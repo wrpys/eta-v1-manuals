@@ -4,3 +4,7 @@ documents:
   revision: 6
   images:
     ../images/login/login-window.png: DglwbNlWhoEDftxiJ5ncGBIInth
+- path: books/etatrade/chapters/trading/order.md
+  feishu_token: Mh15d1y9WoJwXLxA7qtcj0R9nIb
+  revision: 4
+  images: {}

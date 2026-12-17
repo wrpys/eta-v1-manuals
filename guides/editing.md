@@ -13,9 +13,20 @@
 ## 3. 在飞书编辑
 
 1. 人工或 Agent 在飞书内部工作稿中修改。
-2. 修改完成后，由 Agent 提取正文、图片和表格，转换为 Markdown 差异。
-3. Agent 将差异合入 Git，提交信息注明来源：`feat(docs): 收稿自飞书 <文档名>（修订号 <n>）`。
-4. 合入后更新 `publishing/feishu-map.yaml` 中该文档的“最近收稿修订号”。
+2. 修改完成后执行收稿：`python scripts/feishu-pull.py <章节路径>`，脚本自动拉取飞书内容、还原图片路径并写回 Git。
+3. 查看 `git diff`：重点检查步骤编号、图片位置等格式变化（飞书导出会丢失列表嵌套图片和起始编号），必要时手动修正。
+4. 提交，信息格式：`feat(docs): 收稿自飞书 <章节>（修订号 <n>）`。
+
+## 3.1 推送到飞书
+
+```text
+python scripts/feishu-push.py <章节路径>              # 新建
+python scripts/feishu-push.py <章节路径> --update     # 覆盖已有文档
+```
+
+- `--update` 是**全文覆盖**，飞书侧未收稿的修改会丢失，执行前必须先 `feishu-pull`。
+- 推送后飞书文档的修订号会记录到 `feishu-map.yaml`。
+- 切换编辑端的“交接点”就是 `feishu-map.yaml` 中的 `revision`。
 
 ## 4. 切换编辑端
 
