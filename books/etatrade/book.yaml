@@ -1,0 +1,19 @@
+id: etatrade
+title: EtaTrade 用户使用手册
+product: ETA
+product_line: "1.0"
+software_version: "1.10.12"
+language: zh-CN
+audience: trader
+
+chapters:
+  - chapters/overview.md
+  - chapters/installation.md
+  - chapters/login.md
+  - chapters/workspace.md
+  - chapters/trading/order.md
+  - chapters/trading/cancel.md
+  - chapters/trading/lightning.md
+  - chapters/settings/config.md
+  - chapters/settings/logs.md
+  - chapters/faq.md
