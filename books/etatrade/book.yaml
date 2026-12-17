@@ -5,6 +5,8 @@ product_line: "1.0"
 software_version: "1.10.12"
 language: zh-CN
 audience: trader
+revision: R001
+company: ETA 产品组
 
 chapters:
   - chapters/overview.md

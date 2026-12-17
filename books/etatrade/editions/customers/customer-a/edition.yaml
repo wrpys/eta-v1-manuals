@@ -1,0 +1,9 @@
+id: customer-a
+title: 客户 A 版
+# 只允许发布以下章节；通用版新增章节不会自动出现在本版本中
+chapters:
+  - chapters/overview.md
+  - chapters/login.md
+  - chapters/workspace.md
+  - chapters/trading/order.md
+  - chapters/faq.md

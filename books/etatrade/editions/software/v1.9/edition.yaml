@@ -1,0 +1,14 @@
+id: software-v1.9
+title: 适用 EtaTrade 1.9 的版本
+software_version: "1.9.8"
+# 1.9 没有“闪电下单”，从章节清单中移除
+chapters:
+  - chapters/overview.md
+  - chapters/installation.md
+  - chapters/login.md
+  - chapters/workspace.md
+  - chapters/trading/order.md
+  - chapters/trading/cancel.md
+  - chapters/settings/config.md
+  - chapters/settings/logs.md
+  - chapters/faq.md

@@ -1,2 +1,14 @@
 # 发布记录。每次正式发布登记一条，由人工确认后填写。
-releases: []
+# pdf_sha256 由 scripts/build.py 输出；feishu_url 在飞书发布后补充。
+releases:
+  - book: etatrade
+    edition: general
+    revision: R001
+    git_commit: 待填写
+    software_version: "1.10.12"
+    date: 2026-12-17
+    pdf_file: ETA1.0-EtaTrade-用户使用手册-通用版-R001.pdf
+    pdf_sha256: d3a5e9e2925718724caf512b2a9dc5438ff68e824bb3ddad219a1e256fe0aacf
+    pages: 17
+    feishu_url: ""
+    note: 链路验证版本，内容为模拟数据
