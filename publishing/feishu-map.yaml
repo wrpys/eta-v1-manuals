@@ -1,7 +1,6 @@
-# 飞书内部工作稿与 Git 章节的映射，供收稿工具使用。
-# token 填飞书文档的 document token；revision 填上次收稿时的修订号。
-documents: []
-# 示例：
-# - path: books/etatrade/chapters/login.md
-#   feishu_token: xxxxxx
-#   revision: 7
+documents:
+- path: books/etatrade/chapters/login.md
+  feishu_token: Wv73dEDywoRUiRxliXVcHHiFnOd
+  revision: 6
+  images:
+    ../images/login/login-window.png: DglwbNlWhoEDftxiJ5ncGBIInth
