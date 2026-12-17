@@ -4,7 +4,7 @@ ETA 1.0 产品线的用户文档项目。正式原稿为 Git 中的 Markdown，�
 
 ## 当前状态
 
-首期以 **EtaTrade 用户使用手册** 验证整套体系，目前处于第一阶段（建立项目与规范）。
+首期以 **EtaTrade 用户使用手册** 验证整套体系。Git → PDF → 发布 Tag → GitHub Release 链路已验证通过（内容为模拟数据）。
 
 ## 手册目录
 
@@ -32,6 +32,18 @@ ETA 1.0 产品线的用户文档项目。正式原稿为 Git 中的 Markdown，�
 1. 阅读根目录 `AGENTS.md` 了解 AI Agent 协作约定。
 2. 写作前阅读 `guides/writing.md` 和 `guides/screenshots.md`。
 3. 新章节加入 `books/<手册>/book.yaml` 的 `chapters` 列表后才会被构建。
+
+## 构建与发布
+
+```text
+python scripts/check.py                            # 检查章节、图片、编码、术语
+python scripts/build.py books/etatrade             # 生成 build/etatrade/etatrade.pdf
+python scripts/build.py books/etatrade --edition customers/customer-a   # 客户特定版
+```
+
+发布记录见 `publishing/releases.yaml`，Tag 规则见 `guides/publishing.md`。
+
+依赖：Pandoc 3.x、Python 3 + PyYAML、Microsoft Edge。
 
 ## 相关项目
 

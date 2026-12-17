@@ -4,11 +4,12 @@ releases:
   - book: etatrade
     edition: general
     revision: R001
-    git_commit: 待填写
+    git_commit: 4f1b945
     software_version: "1.10.12"
     date: 2026-12-17
     pdf_file: ETA1.0-EtaTrade-用户使用手册-通用版-R001.pdf
     pdf_sha256: d3a5e9e2925718724caf512b2a9dc5438ff68e824bb3ddad219a1e256fe0aacf
     pages: 17
     feishu_url: ""
+    github_release: https://github.com/wrpys/eta-v1-manuals/releases/tag/etatrade/general/r001
     note: 链路验证版本，内容为模拟数据
