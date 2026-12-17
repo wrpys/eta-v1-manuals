@@ -1,7 +1,7 @@
 documents:
 - path: books/etatrade/chapters/login.md
   feishu_token: Wv73dEDywoRUiRxliXVcHHiFnOd
-  revision: 6
+  revision: 9
   images:
     ../images/login/login-window.png: DglwbNlWhoEDftxiJ5ncGBIInth
 - path: books/etatrade/chapters/trading/order.md
