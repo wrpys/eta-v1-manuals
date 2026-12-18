@@ -102,16 +102,18 @@ python -m pip install pyyaml -i https://pypi.internal.example.com/simple --trust
 
 ## 2. 获取仓库并推送到 GitLab
 
-### 2.1 从现有仓库克隆到新电脑
+### 2.1 克隆现有仓库到新电脑
 
-如果新电脑能访问当前仓库所在的 GitHub（或负责人打包），直接克隆：
+**首选：直接从 GitHub 克隆**（新电脑能访问外网时）：
 
 ```
 git clone https://github.com/wrpys/eta-v1-manuals.git
 cd eta-v1-manuals
 ```
 
-不能访问时，由负责人在原电脑上执行 `git bundle create eta-v1-manuals.bundle --all`，把 `eta-v1-manuals.bundle` 拷到新电脑：
+克隆下来的内容与原电脑目录一致（含全部提交历史和 Tag）。原电脑 `build/` 下的生成物不在仓库里，不需要拷贝，装好 Pandoc 后重新执行 `build.py` 即可。
+
+**备选：git bundle 离线搬运**（新电脑不能访问外网时），由负责人在原电脑仓库目录下执行 `git bundle create eta-v1-manuals.bundle --all`，把 `eta-v1-manuals.bundle` 拷到新电脑：
 
 ```
 git clone eta-v1-manuals.bundle eta-v1-manuals
