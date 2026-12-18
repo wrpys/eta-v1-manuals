@@ -23,6 +23,14 @@
 - 术语以 `shared/glossary.md` 为准；不确定的功能行为先查源码仓或询问，不要凭推测编写。
 - 截图必须脱敏（账号、资金、IP、客户名等），使用相对路径 `images/xxx.png`，PNG 格式。
 
+## 在新电脑 / 内网部署
+
+新环境部署按 `guides/deploy-intranet.md` 执行。要点：
+
+- 飞书登录凭证绑定 Windows 用户密钥存储，**不能拷贝配置文件迁移**，新电脑必须重新 `lark-cli auth login`。
+- `publishing/feishu-map.yaml` 里的文档 token 归属于创建它的飞书账号，换账号后要先解决文档权限（见手册 4.3）。
+- 不要把 `build/` 产物和任何飞书 App Secret 提交进仓库。
+
 ## 编辑纪律
 
 - 一次提交只做一件事，提交信息说明改了哪本手册的哪个章节。
